@@ -1,4 +1,4 @@
-# RealEstateCRM
+# Real Estate Intelligence - CRM based Platform
 RealEstateCRM is a customer relationship management system designed for real estate businesses to manage their clients and properties. It provides features for managing contacts, properties, and interactions. The system aims to streamline real estate operations and improve customer engagement.
 
 ## How it works
